@@ -1,0 +1,158 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <!-- Faz a pÃ¡gina se ajustar bem na tela do celular -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seu T&eacute;cnico de PC</title>
+
+  <style>
+    /* ====== CORES (mude aqui para personalizar) ====== */
+    :root {
+      --fundo-card: #0b2a5b;      /* azul escuro da sua logo */
+      --borda: #4db8ff;           /* azul claro da sua logo */
+      --texto: #ffffff;
+      --texto-suave: #4db8ff;
+      --whatsapp: #25d366;
+      --whatsapp-escuro: #1ebe5a;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+
+      /* FUNDO DA FLORESTA (imagem pixelada: fundo-celular.png) */
+      background-color: #4a8fff;
+      background-image: url("fundo-celular.png");
+      background-size: cover;
+      background-position: center bottom;
+      background-repeat: no-repeat;
+      image-rendering: pixelated;   /* deixa os pixels nÃ­tidos, sem borrar */
+    }
+
+    /* Em telas largas (computador), usa a versÃ£o horizontal do fundo */
+    @media (min-aspect-ratio: 1/1) {
+      body {
+        background-image: url("fundo-pc.png");
+      }
+    }
+
+    /* Caixa central */
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: var(--fundo-card);
+      border: 3px solid var(--borda);
+      border-radius: 24px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    /* Logo redonda */
+    .logo {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      margin: 0 auto 18px;
+      border: 4px solid var(--borda);
+      overflow: hidden;
+      background: #0f172a;
+    }
+
+    .logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: var(--texto);
+      margin-bottom: 8px;
+    }
+
+    .descricao {
+      font-size: 15px;
+      color: var(--texto-suave);
+      margin-bottom: 28px;
+      line-height: 1.4;
+    }
+
+    /* Estilo comum aos dois botÃµes */
+    .botao {
+      display: block;
+      width: 100%;
+      padding: 16px;
+      margin-bottom: 14px;
+      border-radius: 14px;
+      color: white;
+      font-size: 17px;
+      font-weight: bold;
+      text-decoration: none;
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .botao:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Efeito ao passar o mouse / tocar */
+    .botao:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+    }
+
+    .botao-whatsapp {
+      background: var(--whatsapp);
+    }
+
+    .botao-whatsapp:hover {
+      background: var(--whatsapp-escuro);
+    }
+
+    .botao-instagram {
+      background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+
+    <!-- LOGO (arquivo logo.png, precisa estar na mesma pasta do index.html) -->
+    <div class="logo"><img src="logo.png" alt="Logo Seu T&eacute;cnico de PC"></div>
+
+    <h1>@seutecnicodepc</h1>
+    <p class="descricao">Conserto &middot; Upgrade &middot; Manuten&ccedil;&atilde;o</p>
+
+    <!-- BOTÃƒO 1: WhatsApp
+         Troque 55DDDNUMERO pelo seu nÃºmero, sÃ³ com nÃºmeros.
+         Exemplo: 5585912345678
+         O texto depois de ?text= Ã© a mensagem que jÃ¡ aparece pronta (use %20 no lugar dos espaÃ§os). -->
+    <a class="botao botao-whatsapp"
+       href="https://wa.me/558588609203?text=Ol%C3%A1!%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento"
+       target="_blank" rel="noopener">&#128172; Chamar no WhatsApp</a>
+
+    <!-- BOTÃƒO 2: Instagram -->
+    <a class="botao botao-instagram"
+       href="https://instagram.com/seutecnicodepc"
+       target="_blank" rel="noopener">&#128248; Seguir no Instagram</a>
+
+  </main>
+</body>
+</html>
+
+
+
